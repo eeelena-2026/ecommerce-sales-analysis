@@ -1,0 +1,43 @@
+# E-commerce Sales & Profitability Analysis
+
+## Business Case
+
+The management team of an e-commerce company wants to analyze sales performance and profitability to improve business decisions.
+
+The company needs answers to the following questions:
+
+- Which products generate the highest revenue?
+- Which product categories are the most profitable?
+- Which customers contribute the most to revenue?
+- How does discount affect profitability?
+- Which products belong to A, B and C groups according to ABC analysis?
+- What business recommendations can be made based on the analysis?
+
+---
+
+## Project Goal
+
+Perform an end-to-end analytical study using SQL and Python.
+
+The project includes:
+
+- data generation
+- data quality assessment
+- exploratory data analysis
+- KPI calculation
+- ABC analysis
+- profitability analysis
+- business recommendations
+
+---
+
+## Technologies
+
+- Python
+- Pandas
+- Polars
+- SQL
+- PostgreSQL
+- Matplotlib
+- DataLens
+- Git
